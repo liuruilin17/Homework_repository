@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-short int divide(unsigned short  int a, unsigned short int b){
+int divide(unsigned short  int a, unsigned short int b){
     if(b == 0){
         return -1;
     }
